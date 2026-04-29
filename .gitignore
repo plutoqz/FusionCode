@@ -1,0 +1,13 @@
+.aider*
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+.env
+.env.*
+*.env
+.venv/
+venv/
+runtime/outputs/
+runtime/uploads/
+Thumbs.db

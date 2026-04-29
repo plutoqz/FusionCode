@@ -1,0 +1,12 @@
+{
+  "v8_engine": {
+    "project_root": "F:/瓦片系统/MapTile_Fusion_1",
+    "algorithm_core": "F:/瓦片系统/MapTile_Fusion_1/algorithm_core",
+    "adapter": "F:/瓦片系统/MapTile_Fusion_1/algorithm_adapter.py"
+  },
+  "cpp_engine": {
+    "repo_root": "C:/Users/10537/Desktop/pk_building_fusion_system - RESIS/external_repos/TreeConstrPolyMatching_opt_idexport",
+    "runner_script": "C:/Users/10537/Desktop/pk_building_fusion_system - RESIS/external_repos/TreeConstrPolyMatching_opt_idexport/scripts/run_fullflow_roadrules_v1.ps1",
+    "final_output_gpkg": "C:/Users/10537/Desktop/pk_building_fusion_system - RESIS/external_repos/TreeConstrPolyMatching_opt_idexport/diagnostics/cascade_fusion_osm_gg_ms_roadrules_v1/cascade_fusion_prototype.gpkg"
+  }
+}

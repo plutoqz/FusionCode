@@ -1,0 +1,19 @@
+{
+  "app_title": "建筑物匹配融合与冲突处理系统",
+  "app_id": "pk.building.fusion.desktop",
+  "qgis_prefix_path": "C:\\Program Files\\QGIS 3.40.8\\apps\\qgis-ltr",
+  "task_service_url": "http://127.0.0.1:8000",
+  "db_host": "127.0.0.1",
+  "db_port": "6543",
+  "db_name": "pk_building",
+  "db_schema": "public",
+  "db_user": "pk_user",
+  "db_password": "",
+  "tile_tools_visible": false,
+  "icon_candidates": [
+    "app_icon.ico",
+    "app_icon.png",
+    "app_icon.webp",
+    "qgis.ico"
+  ]
+}
